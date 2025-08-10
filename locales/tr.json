@@ -1,0 +1,137 @@
+{
+  "common": {
+    "continue": "Devam Et",
+    "cancel": "İptal",
+    "save": "Kaydet",
+    "delete": "Sil",
+    "edit": "Düzenle",
+    "back": "Geri",
+    "next": "İleri",
+    "done": "Tamam",
+    "loading": "Yükleniyor...",
+    "error": "Hata",
+    "success": "Başarılı"
+  },
+  "auth": {
+    "phoneTitle": "Telefon Numaranı Gir",
+    "phoneSubtitle": "Sana bir doğrulama kodu göndereceğiz",
+    "verifyTitle": "Doğrulama Kodu",
+    "verifySubtitle": "{{phone}} numarasına gönderilen 6 haneli kodu gir",
+    "resendCode": "Kodu tekrar gönder",
+    "terms": "Devam ederek Kullanım Şartları ve Gizlilik Politikası'nı kabul etmiş olursun."
+  },
+  "onboarding": {
+    "basicInfoTitle": "Temel Bilgiler",
+    "basicInfoSubtitle": "Kendini tanıtalım",
+    "preferencesTitle": "Tercihler",
+    "preferencesSubtitle": "Kimleri arıyorsun?",
+    "photosTitle": "Fotoğraflar",
+    "photosSubtitle": "Kendini en iyi şekilde göster",
+    "bioTitle": "Biyografi",
+    "bioSubtitle": "Kendini tanıt (isteğe bağlı)",
+    "name": "Adın",
+    "dateOfBirth": "Doğum Tarihi",
+    "gender": "Cinsiyet",
+    "orientation": "Cinsel Yönelim",
+    "lookingFor": "Aradığın",
+    "addPhoto": "Fotoğraf Ekle",
+    "primaryPhoto": "Ana Fotoğraf",
+    "bioPlaceholder": "Kendinden bahset...",
+    "complete": "Tamamla"
+  },
+  "discovery": {
+    "title": "Keşfet",
+    "noMoreCards": "Tüm kişileri gördün!",
+    "noMoreCardsSubtitle": "Yeni kişiler için biraz sonra tekrar dene",
+    "refresh": "Yenile",
+    "liked": "BEĞENDİN",
+    "passed": "GEÇTİN",
+    "superLike": "SÜPER BEĞENİ",
+    "openingMove": "Soru hazır — cevapla ve başlat!",
+    "spotlightBanner": "Spotlight ile daha çok görüln!"
+  },
+  "matches": {
+    "title": "Eşleşmeler",
+    "newMatch": "Yeni eşleşme!",
+    "matchCount": "{{count}} eşleşme",
+    "noMatches": "Henüz eşleşmen yok",
+    "noMatchesSubtitle": "Keşfet sekmesine git ve beğenmeye başla!",
+    "expiresIn": "{{hours}}s içinde doluyor",
+    "youSent": "Sen: "
+  },
+  "chat": {
+    "typeMessage": "Mesaj yaz...",
+    "femaleFirstMessage": "Bu eşleşmede kadın ilk mesajı gönderiyor 💫",
+    "matchExpired": "Bu eşleşme doldu",
+    "extend": "Süre Uzat",
+    "extendConfirm": "Bu eşleşmeye 24 saat daha süre eklemek istiyor musun?",
+    "extendSuccess": "24 saat eklendi!",
+    "photo": "📷 Fotoğraf"
+  },
+  "likes": {
+    "title": "Seni Beğenenler",
+    "noLikes": "Henüz kimse seni beğenmedi",
+    "noLikesSubtitle": "Keşfet sekmesine git ve daha fazla kişiye ulaş!",
+    "likedYouCount": "{{count}} kişi seni beğendi!",
+    "likedYouSubtitle": "Seni beğenenleri gör ve şansı kaçırma.",
+    "unlockWithPremium": "Premium ile gör",
+    "upgradeToPremium": "Premium'a Geç"
+  },
+  "premium": {
+    "title": "Premium",
+    "heroTitle": "BeeLine Premium",
+    "heroSubtitle": "Daha fazla eşleşme, daha iyi deneyim",
+    "currentPlan": "Mevcut Plan",
+    "premiumActive": "Premium Aktif",
+    "validUntil": "{{date}} tarihine kadar",
+    "selectPlan": "Plan Seç",
+    "premium": "Premium",
+    "premiumPlus": "Premium+",
+    "mostPopular": "En Popüler",
+    "startWith": "{{price}}/ay ile Başla",
+    "cancelAnytime": "İstediğin zaman iptal edebilirsin",
+    "features": {
+      "likedYou": "Seni Beğenenleri Gör",
+      "likedYouDesc": "Kim seni beğendi öğren ve şansı kaçırma",
+      "unlimitedBacktrack": "Sınırsız Geri Al",
+      "unlimitedBacktrackDesc": "Yanlış geçişleri geri al, fırsatları yakala",
+      "extend": "Süre Uzatma",
+      "extendDesc": "Eşleşmelerine ekstra 24 saat kazan",
+      "advancedFilters": "Gelişmiş Filtreler",
+      "advancedFiltersDesc": "Boy, eğitim, alışkanlıklar ve daha fazlası",
+      "monthlySpotlight": "Aylık Spotlight",
+      "monthlySpotlightDesc": "Her ay bedava Spotlight ile öne çık",
+      "monthlySuperSwipe": "Aylık SuperSwipe",
+      "monthlySuperSwipeDesc": "Her ay bedava SuperSwipe paketi"
+    }
+  },
+  "profile": {
+    "title": "Profil",
+    "editProfile": "Profili Düzenle",
+    "freeAccount": "Ücretsiz Hesap",
+    "premiumMember": "Premium Üye",
+    "quickAccess": "Hızlı Erişim",
+    "incognitoMode": "Gizli Mod",
+    "incognitoActive": "Gizli Mod (Aktif)",
+    "travelMode": "Seyahat Modu",
+    "safetyPrivacy": "Güvenlik ve Gizlilik",
+    "signOut": "Çıkış Yap",
+    "signOutConfirm": "BeeLine'dan çıkış yapmak istediğine emin misin?"
+  },
+  "safety": {
+    "report": "Şikayet Et",
+    "block": "Engelle",
+    "reportUser": "Kullanıcıyı Şikayet Et",
+    "blockUser": "Kullanıcıyı Engelle",
+    "reportCategories": {
+      "spam": "Spam",
+      "harassment": "Taciz",
+      "inappropriate_content": "Uygunsuz İçerik",
+      "fake_profile": "Sahte Profil",
+      "other": "Diğer"
+    },
+    "reportDescription": "Açıklama (isteğe bağlı)",
+    "reportSubmitted": "Şikayetin alındı",
+    "userBlocked": "Kullanıcı engellendi"
+  }
+}
